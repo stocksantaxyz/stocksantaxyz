@@ -8,10 +8,10 @@
   <a href="https://x.com/stocksantaxyz"><img alt="X" src="https://img.shields.io/badge/X-@stocksantaxyz-e9e9ef?style=for-the-badge&logo=x&labelColor=05060a"></a>
 </p>
 
-**Stock Santa ($SANTA)** is a meme on **Robinhood Chain**, launched on **Pons v3** and paired with tokenized **NVDA**.
+**Stock Santa ($SANTA)** is a meme on **Robinhood Chain**, launching on **Pons v3** and paired with tokenized **NVDA**.
 
-- Every trade pays a creator fee in NVDA into **Santa's Sack**, a public wallet.
-- Each drop gifts **80%** of the sack to the **Nice list** (holders who didn't sell) and burns **20%** as **coal**.
+- Every trade pays a creator fee in NVDA into **Santa's Sack**, a contract with no withdraw function.
+- **80%** is the gift pot for the **Nice list** (holders who didn't sell), **20%** is burned as **coal**.
 - Advent drops Dec 18-24 at 9 PM PT, the **Big Drop** on Christmas, then every Sunday.
 
 | | |
